@@ -15,5 +15,5 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 <p align="left">
-  <img src="https://api.boot.dev/v1/users/public/dbd3e2d8-ac63-4e06-b974-cbdc228c5126/thumbnail" >
+  <img src="https://api.boot.dev/v1/users/public/dbd3e2d8-ac63-4e06-b974-cbdc228c5126/thumbnail" alt="Boot.dev profile card" />
 </p>
