@@ -14,6 +14,7 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
-<p align="left">
+
+<p align="center">
   <img src="https://api.boot.dev/v1/users/public/dbd3e2d8-ac63-4e06-b974-cbdc228c5126/thumbnail" alt="Boot.dev profile card" />
 </p>
